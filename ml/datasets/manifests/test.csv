@@ -1,0 +1,5 @@
+image_path,crop,image_type,disease,healthy_status,source_dataset,class_id
+sample_test_images/Apple_Scab_Real.jpg,Apple,leaf,Apple Scab,diseased,Real_Extension,0
+sample_test_images/Tomato_Early_Blight_Real.jpg,Tomato,leaf,Early Blight,diseased,Real_Extension,29
+sample_test_images/Chilli_Pepper_Disease_Real.jpg,Chilli,leaf,Bacterial Leaf Spot,diseased,Extension_Pathology,39
+sample_test_images/Mango_Anthracnose_Scientific.jpg,Mango,leaf,Anthracnose,diseased,ICAR_CISH,41

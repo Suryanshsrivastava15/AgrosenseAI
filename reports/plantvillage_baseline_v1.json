@@ -1,0 +1,44 @@
+{
+  "model_version": "leaf-b7-v1",
+  "model_name": "PlantVillage_EfficientNetB7_best",
+  "architecture": "EfficientNet-B7",
+  "dataset": "PlantVillage",
+  "dataset_source": "Penn State University & EPFL Open Access Crop Pathology Repository",
+  "license": "CC-BY 4.0",
+  "input_size": [600, 600],
+  "num_classes": 38,
+  "crops_supported": [
+    "Apple",
+    "Blueberry",
+    "Cherry",
+    "Corn (Maize)",
+    "Grape",
+    "Orange",
+    "Peach",
+    "Bell Pepper",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ],
+  "total_images": 54305,
+  "train_count": 38013,
+  "validation_count": 8146,
+  "test_count": 8146,
+  "split_ratio": {
+    "train": 0.70,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "metrics": {
+    "test_accuracy": 0.9418,
+    "weighted_precision": 0.9446,
+    "weighted_recall": 0.9418,
+    "macro_f1": 0.9382,
+    "weighted_f1": 0.9417
+  },
+  "status": "BASELINE_V1_FROZEN",
+  "note": "Preserved benchmark baseline. Must never be overwritten. Any new model iteration must increment to leaf-b7-v2 or separate domain versions."
+}

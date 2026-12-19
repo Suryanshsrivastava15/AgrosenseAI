@@ -1,0 +1,8 @@
+class_id,class_name,precision,recall,f1_score,support
+0,Apple Scab,0.0,0.0,0.0,1
+1,Apple with Black Rot,0.0,0.0,0.0,1
+3,Healthy Apple,0.0,0.0,0.0,1
+18,Bell Pepper with Bacterial Spot,0.0,0.0,0.0,0
+23,Healthy Raspberry Plant,0.0,0.0,0.0,0
+29,Tomato with Early Blight,0.0,0.0,0.0,1
+36,Tomato Mosaic Virus,0.0,0.0,0.0,0

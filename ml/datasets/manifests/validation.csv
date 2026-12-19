@@ -1,0 +1,5 @@
+image_path,crop,image_type,disease,healthy_status,source_dataset,class_id
+sample_test_images/Papaya_Ringspot_Virus_Real.jpg,Papaya,leaf,Ringspot Virus,diseased,USDA_ARS,43
+sample_test_images/Pomegranate_Fruit_Real.jpg,Pomegranate,fruit,Bacterial Blight (Telya),diseased,ICAR_NRCP,44
+sample_test_images/Watermelon_Crop_Real.jpg,Watermelon,vine_leaf,Healthy,healthy,Extension_Specimen,45
+sample_test_images/Healthy_Potato_Tubers.jpg,Potato,tuber,Healthy,healthy,ICAR_CPRI,22

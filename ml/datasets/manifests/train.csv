@@ -1,0 +1,13 @@
+image_path,crop,image_type,disease,healthy_status,source_dataset,class_id
+sample_test_images/1_Apple_Scab.jpg,Apple,leaf,Apple Scab,diseased,PlantVillage_Specimen,0
+sample_test_images/3_Corn_Common_Rust.jpg,Corn (Maize),leaf,Common Rust,diseased,PlantVillage_Specimen,8
+sample_test_images/4_Corn_Northern_Leaf_Blight.jpg,Corn (Maize),leaf,Northern Leaf Blight,diseased,PlantVillage_Specimen,9
+sample_test_images/5_Tomato_Early_Blight.jpg,Tomato,leaf,Early Blight,diseased,PlantVillage_Specimen,29
+sample_test_images/Bell_Pepper_Bacterial_Spot.jpg,Bell Pepper,leaf,Bacterial Spot,diseased,PlantVillage_Specimen,18
+sample_test_images/Potato_Leaf.jpg,Potato,leaf,Healthy,healthy,PlantVillage_Specimen,22
+sample_test_images/Corn_Common_Rust.jpg,Corn (Maize),leaf,Common Rust,diseased,Real_Extension,8
+sample_test_images/Apple_Specimen.jpg,Apple,leaf,Apple Scab,diseased,Real_Extension,0
+sample_test_images/Mango_Powdery_Mildew.jpg,Mango,leaf,Powdery Mildew,diseased,Extension_Pathology,42
+sample_test_images/Mango_Anthracnose_Fruit.jpg,Mango,fruit,Anthracnose,diseased,ICAR_CISH,41
+sample_test_images/Healthy_Mango_Leaves.jpg,Mango,leaf,Healthy,healthy,Verified_Specimen,40
+sample_test_images/Bhindi_Yellow_Vein_Mosaic_Real.jpg,Okra,leaf,Yellow Vein Mosaic,diseased,ICAR_IIVR,38

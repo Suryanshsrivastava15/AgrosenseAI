@@ -1,0 +1,3 @@
+from ..kb_data import DISEASES_KB_DATA, DISEASES_KB_MAP
+
+__all__ = ["DISEASES_KB_DATA", "DISEASES_KB_MAP"]
